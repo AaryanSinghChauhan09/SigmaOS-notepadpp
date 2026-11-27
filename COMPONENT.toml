@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-notepadpp"
+version = "0.1.0"
+category = "tools"
+description = "Notepad++ text editor integration for SigmaOS"
