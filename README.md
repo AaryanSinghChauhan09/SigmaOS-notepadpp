@@ -6,7 +6,9 @@ Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## Usage
 ```bash
-sigmaos-notepadpp --help
+sigmaos-notepadpp list        # candidate applications and install status
+sigmaos-notepadpp status      # detection status
+sigmaos-notepadpp launch      # launch Notepad++ (args after -- pass through)
 ```
 
 ## License
