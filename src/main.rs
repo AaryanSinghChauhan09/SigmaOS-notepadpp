@@ -9,7 +9,10 @@ use std::process::{exit, Command};
 const CANDIDATES: &[&str] = &["notepad-plus-plus", "notepadpp", "notepad++"];
 
 #[derive(Parser)]
-#[command(name = "sigmaos-notepadpp", about = "Notepad++ text editor integration for SigmaOS")]
+#[command(
+    name = "sigmaos-notepadpp",
+    about = "Notepad++ text editor integration for SigmaOS"
+)]
 struct Cli {
     #[command(subcommand)]
     cmd: Commands,
@@ -53,7 +56,9 @@ fn main() {
         Commands::Status => match pick() {
             Some(p) => println!("sigmaos-notepadpp: ready — {}", p.display()),
             None => {
-                eprintln!("sigmaos-notepadpp: Notepad++ not found; install via sigmaos-pm or Flatpak");
+                eprintln!(
+                    "sigmaos-notepadpp: Notepad++ not found; install via sigmaos-pm or Flatpak"
+                );
                 exit(1);
             }
         },
