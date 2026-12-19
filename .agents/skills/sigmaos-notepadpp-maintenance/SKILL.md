@@ -1,6 +1,6 @@
 ---
 name: sigmaos-notepadpp-maintenance
-description: Maintain SigmaOS-notepadpp (system): Notepad++ text editor integration for SigmaOS
+description: "Maintain SigmaOS-notepadpp (system): Notepad++ text editor integration for SigmaOS"
 ---
 
 # SigmaOS-notepadpp Maintenance & Parity Skill
