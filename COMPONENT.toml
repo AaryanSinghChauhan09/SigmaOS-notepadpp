@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-notepadpp"
 version = "0.1.0"
-category = "tools"
+category = "Text Editors"
 description = "Notepad++ text editor integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
